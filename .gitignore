@@ -39,3 +39,15 @@ secrets*
 Thumbs.db
 .DS_Store
 ~$*
+
+
+# Motor de reservas: fuentes públicas y secretos fuera de Git
+!docs/reservas/
+!docs/reservas/**
+!motor-reservas/backend/.env.example
+motor-reservas/backend/data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+__pycache__/
+*.pyc

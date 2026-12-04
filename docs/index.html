@@ -16,6 +16,9 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script src="reservas/assets/config.js" defer></script>
+  <script src="reservas/assets/booking.js" defer></script>
+  <script src="reservas-enlaces.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -30,7 +33,7 @@
       <a href="#gastronomia">Gastronomía</a>
       <a href="#eventos">Eventos</a>
       <a href="#precheckin">Mi estadía</a>
-      <a class="nav-cta" href="https://wa.me/593987729387?text=Hola%2C%20quisiera%20informaci%C3%B3n%20para%20reservar%20en%20Finca%20San%20Pedro." target="_blank" rel="noopener">Reservar</a>
+      <a class="nav-cta" href="reservas/#busqueda">Reservar</a>
     </nav>
   </header>
 
@@ -43,7 +46,7 @@
         <h1>Un refugio entre<br>montañas y estrellas.</h1>
         <p>Duerme en un domo, recorre el campo a caballo y disfruta la calma de una finca viva en el norte del Ecuador.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="https://wa.me/593987729387?text=Hola%2C%20quiero%20consultar%20disponibilidad%20para%20hospedarme%20en%20Finca%20San%20Pedro." target="_blank" rel="noopener">Consultar disponibilidad</a>
+          <a class="button button-primary" href="reservas/#busqueda">Consultar disponibilidad</a>
           <a class="button button-ghost" href="#experiencias">Descubrir la finca</a>
         </div>
       </div>
@@ -83,32 +86,32 @@
           <p>Un refugio geodésico entre árboles, con cama queen, baño privado, jacuzzi y chimenea eléctrica que puedes encender o apagar con Alexa.</p>
           <dl>
             <div><dt>Capacidad</dt><dd>Hasta 4 personas</dd></div>
-            <div><dt>Hospedaje + desayuno</dt><dd>Desde $170</dd></div>
-            <div><dt>Experiencia completa</dt><dd>Desde $220</dd></div>
+            <div><dt>Hospedaje + desayuno</dt><dd data-reservation-price="DOMO-01" data-plan="plan1">Consultar tarifa</dd></div>
+            <div><dt>Experiencia completa</dt><dd data-reservation-price="DOMO-01" data-plan="plan2">Consultar tarifa</dd></div>
           </dl>
-          <a class="text-link" href="https://wa.me/593987729387?text=Hola%2C%20me%20interesa%20el%20Domo%20Glamping.%20%C2%BFMe%20ayudan%20con%20disponibilidad%20y%20reserva%3F" target="_blank" rel="noopener">Consultar el domo →</a>
+          <a class="text-link" href="reservas/?alojamiento=DOMO-01#busqueda">Consultar el domo</a>
         </div>
       </article>
 
       <div class="stay-grid">
         <article>
           <img src="assets/images/master-suite.webp" alt="Dormitorio principal de la Master Suite" width="1280" height="900" loading="lazy" decoding="async">
-          <div><span>Hasta 5 personas</span><h3>Master Suite</h3><p>Amplitud, jacuzzi y comodidad para una escapada especial.</p><strong>Desde $140</strong></div>
+          <div><span>Hasta 5 personas</span><h3>Master Suite</h3><p>Amplitud, jacuzzi y comodidad para una escapada especial.</p><strong data-reservation-price="MAS-01" data-plan="plan1">Consultar tarifa</strong><a class="text-link booking-card-link" href="reservas/?alojamiento=MAS-01#busqueda">Consultar disponibilidad</a></div>
         </article>
         <article>
           <img src="assets/images/junior-suite.webp" alt="Junior Suite amplia con chimenea" width="1200" height="800" loading="lazy" decoding="async">
-          <div><span>Hasta 2 personas</span><h3>Junior Suite</h3><p>Chimenea de leña, jacuzzi privado para dos y acceso fácil. Coordina el encendido antes de llegar.</p><strong>Desde $115</strong></div>
+          <div><span>Hasta 2 personas</span><h3>Junior Suite</h3><p>Chimenea de leña, jacuzzi privado para dos y acceso fácil. Coordina el encendido antes de llegar.</p><strong data-reservation-price="JUN-01" data-plan="plan1">Consultar tarifa</strong><a class="text-link booking-card-link" href="reservas/?alojamiento=JUN-01#busqueda">Consultar disponibilidad</a></div>
         </article>
         <article>
           <img src="assets/images/superior-deluxe.webp" alt="Habitación Superior Deluxe" width="1800" height="1350" loading="lazy" decoding="async">
-          <div><span>Hasta 5 personas</span><h3>Superior Deluxe</h3><p>Ambiente acogedor, tina y espacio para compartir.</p><strong>Desde $90</strong></div>
+          <div><span>Hasta 5 personas</span><h3>Superior Deluxe</h3><p>Ambiente acogedor, tina y espacio para compartir.</p><strong data-reservation-price="DEL-01" data-plan="plan1">Consultar tarifa</strong><a class="text-link booking-card-link" href="reservas/?alojamiento=DEL-01#busqueda">Consultar disponibilidad</a></div>
         </article>
         <article>
           <img src="assets/images/estandar.webp" alt="Cama matrimonial y paredes de ladrillo de la habitación Estándar" width="1280" height="900" loading="lazy" decoding="async">
-          <div><span>Hasta 2 personas</span><h3>Estándar</h3><p>Sencilla, cómoda y conectada con todos los espacios de la finca.</p><strong>Desde $70</strong></div>
+          <div><span>Hasta 2 personas</span><h3>Estándar</h3><p>Sencilla, cómoda y conectada con todos los espacios de la finca.</p><strong data-reservation-price="STD-01" data-plan="plan1">Consultar tarifa</strong><a class="text-link booking-card-link" href="reservas/?alojamiento=STD-01#busqueda">Consultar disponibilidad</a></div>
         </article>
       </div>
-      <p class="price-note">Precios referenciales. Fines de semana, feriados y personas adicionales pueden tener variaciones. Confirma el valor final por WhatsApp.</p>
+      <p class="price-note">Tarifas desde dos personas por noche, con IVA y servicio incluidos. Consulta fechas, plan y huéspedes para conocer el total de tu estadía. La finca corroborará el cupo antes de confirmar.</p>
     </section>
 
     <section class="experiences" id="experiencias">
@@ -201,7 +204,7 @@
     <section class="section faq" id="preguntas" aria-labelledby="faq-title">
       <div><p class="eyebrow green">Antes del viaje</p><h2 id="faq-title">Unos detalles<br>para tu visita.</h2></div>
       <div class="faq-list">
-        <details><summary>¿Cómo reservo?</summary><p>Escríbenos por WhatsApp con las fechas, el número de personas y el alojamiento que te interesa. La administración te indicará disponibilidad, valor final y condiciones del anticipo.</p></details>
+        <details><summary>¿Cómo reservo?</summary><p><a href="reservas/#busqueda">Consulta fechas, huéspedes y plan en nuestro buscador</a>. Elige tu opción y envíanos la solicitud por WhatsApp. Administración corrobora el cupo y te comparte las instrucciones de pago; la reserva queda confirmada cuando la finca te lo comunique.</p></details>
         <details><summary>¿Qué incluye cada plan?</summary><p>El plan Hospedaje + Desayuno incluye desayuno americano y actividades de la finca. Experiencia Completa añade cena con entrada, plato fuerte, postre y bebida. Confirma los detalles de tu habitación y los servicios incluidos al reservar.</p></details>
         <details><summary>¿Hay que subir escaleras?</summary><p>La mayoría de habitaciones y el domo requieren subir y bajar escaleras. La Junior Suite tiene el acceso más fácil, chimenea de leña y jacuzzi privado para dos. Si tienes una necesidad de movilidad, coméntala antes de reservar para evaluar la opción adecuada.</p></details>
         <details><summary>¿Puedo avisar sobre alergias o alimentación?</summary><p>Sí. Indica tus restricciones y preferencias en el pre-check-in. Para alergias o necesidades especiales, confirma también la adaptación con la administración antes de tu llegada.</p></details>
@@ -238,7 +241,7 @@
     </div>
     <div>
       <h2>Información</h2>
-      <a href="Tarifas%20Finca%20San%20Pedro%202026.pdf" target="_blank" rel="noopener">Tarifario 2026</a>
+      <a href="reservas/#tarifas">Tarifas de hospedaje</a>
       <a href="Menu%202026%20(Feb%202026).pdf" target="_blank" rel="noopener">Menú 2026</a>
       <a href="#precheckin">Pre-check-in y personalización</a>
       <a href="#preguntas">Preguntas frecuentes</a>
@@ -252,3 +255,4 @@
   <a class="whatsapp-float" href="https://wa.me/593987729387?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20Finca%20San%20Pedro." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">WhatsApp</a>
 </body>
 </html>
+
